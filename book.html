@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking</title>
+    <link rel="stylesheet" href="css/booking.css" />
+  </head>
+  <body>
+    <div id="container">
+      <div id="content">
+          <h2 class="book">Booking Form</h2>
+    <p class="book">Book your room now and live like royalty</p>
+    <form action="" method="post">
+      <div class="form-group">
+        <div>
+          <label for="name">Full Name:</label><br />
+          <input type="text" id="name" name="name" required /><br /><br />
+        </div>
+
+        <div>
+          <label for="phone">Phone Number:</label><br />
+          <input type="number" id="phone" name="phone" required /><br /><br />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div>
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+        </div>
+
+        <div>
+          <label for="checkin">Check-in Date:</label><br />
+          <input type="date" id="checkin" name="checkin" required /><br /><br />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div>
+          <label for="room">Select Room:</label><br />
+          <select id="room" name="room" required>
+            <option value="101">Room 101 - $200 per night</option>
+            <option value="102">Room 102 - $150 per night</option>
+            <option value="103">Room 103 - $300 per night</option>
+            <option value="104">Room 104 - $400 per night</option></select
+          ><br /><br />
+        </div>
+        <div>
+          <label for="checkout">Check-out Date:</label><br />
+          <input
+            type="date"
+            id="checkout"
+            name="checkout"
+            required
+          /><br /><br />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <div>
+          <label for="guests">Number of Guests:</label><br />
+          <input
+            type="number"
+            id="guests"
+            name="guests"
+            min="1"
+            required
+          /><br /><br />
+        </div>
+
+        <div>
+          <label for="payment">Payment Method:</label><br />
+          <select id="payment" name="payment">
+            <option value="credit">Credit Card</option>
+            <option value="debit">Debit Card</option>
+            <option value="bank">Bank Transfer</option>
+            <option value="cash">Cash on Arrival</option></select
+          ><br /><br />
+        </div>
+      </div>
+
+      <div class="form-request">
+        <div>
+          <label for="requests">Special Requests:</label><br />
+          <textarea id="requests" name="requests" rows="5" cols="45"></textarea
+          ><br /><br />
+        </div>
+      </div>
+
+      <button type="submit">Book Now</button>
+
+      <hr />
+    </form>
+      </div>
+    </div>
+
+    <script>
+      document
+        .querySelector("form")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+          alert("Thank you! Your booking has been received.");
+          // Optionally reset the form:
+          // event.target.reset();
+        });
+    </script>
+  </body>
+</html>

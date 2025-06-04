@@ -1,0 +1,63 @@
+body {
+  line-height: 35px;
+  font-family: Arial, sans-serif;
+}
+
+#logo {
+  margin: auto;
+  display: block;
+}
+
+#navbar {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+#navbar a {
+  text-decoration: none;
+  text-align: center;
+}
+
+#container {
+  margin: 0 100px;
+}
+
+#header {
+  text-align: center;
+}
+
+#header h1 {
+  font-size: 40px;
+  color: #333;
+}
+#header p {
+  color: #333;
+  font-style: italic;
+}
+
+.room {
+  flex: 0 0 40%; /* Reduced width for smaller cards */
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  margin-bottom: 20px; /* Optional: space between rows */
+}
+
+#room-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Adds space between rooms */
+  justify-content: space-around; /* Distributes rooms evenly */
+}
+
+.room img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+#footer {
+  text-align: center;
+  margin-top: 50px;
+}
